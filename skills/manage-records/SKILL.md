@@ -49,3 +49,5 @@ Quick Start setup separates connecting a source, choosing its search scope and p
 
 
 Preserve `origin` (`captured` or `collected`) separately from `content_origin` (`user_authored` or `external`) in record reads and report citations. Arrival origin describes how the item entered Countervault; neither label establishes truth. Quick Start saves selected results as receipted, pending `collected` Inbox items and never auto-files them in the current web flow. Pending Inbox items remain private and are not exposed through folder-reading tools; the user files them in Countervault before ordinary folder access applies. Reports and exports carry the same origin labels. Existing tool permissions are unchanged.
+
+Quick Start Sources offers Back to Quick Start setup without discarding the draft. Drive has Use My Drive, Choose folders and Choose files; folder and file choices can be combined. My Drive is subject to Quick Start's 500-file limit, not a comprehensive all-Drive scan. File-only access requires the separate read-only connection for folders/My Drive. Direct the user to the web connection card; never start a scan or grant permission on their behalf.
